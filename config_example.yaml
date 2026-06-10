@@ -1,0 +1,145 @@
+api_keys:
+  news_api: "your_news_api_key_here"
+  groq_api: "your_groq_api_key_here"
+  GEMINI_API_KEY: "your_gemini_api_key_here"
+
+models:
+  fake_news_model_path: "Finetuning/model.safetensors"
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  groq_model: "llama-3.1-8b-instant"
+  gemini_model: "gemini-2.5-flash-preview-04-17"
+
+app:
+  page_title: "Advanced AI News Analysis System"
+  layout: "wide"
+  cache_duration: 300
+  max_articles_per_query: 20
+database:
+  trend_data_path: "trend_data.db"
+  user_profiles_path: "user_profiles.db"
+
+fact_check_sources:
+  snopes: "https://www.snopes.com/feed/"
+  politifact: "https://www.politifact.com/rss/statements/"
+  factcheck: "https://www.factcheck.org/feed/"
+
+political_keywords:
+  left:
+    - "progressive"
+    - "liberal"
+    - "democrat"
+    - "climate change"
+    - "social justice"
+    - "equality"
+    - "regulation"
+    - "welfare"
+    - "universal healthcare"
+    - "gun control"
+    - "diversity"
+    - "inclusion"
+    - "renewable energy"
+    - "labor unions"
+  
+  right:
+    - "conservative"
+    - "republican"
+    - "traditional"
+    - "free market"
+    - "immigration control"
+    - "second amendment"
+    - "deregulation"
+    - "tax cuts"
+    - "law and order"
+    - "traditional values"
+    - "national security"
+    - "border security"
+  
+  neutral:
+    - "bipartisan"
+    - "moderate"
+    - "centrist"
+    - "balanced"
+    - "objective"
+    - "nonpartisan"
+    - "factual"
+    - "data-driven"
+    - "evidence-based"
+
+source_ratings:
+  "Reuters": 0.95
+  "Associated Press": 0.95
+  "BBC News": 0.90
+  "The Guardian": 0.85
+  "The New York Times": 0.85
+  "CNN": 0.80
+  "NPR": 0.90
+  "PBS NewsHour": 0.90
+  "The Wall Street Journal": 0.85
+  "USA Today": 0.75
+  "ABC News": 0.75
+  "CBS News": 0.75
+  "NBC News": 0.75
+  "Time": 0.70
+  "Newsweek": 0.70
+  "Fox News": 0.60
+  "MSNBC": 0.65
+  "The Daily Mail": 0.50
+  "New York Post": 0.55
+  "The Sun": 0.45
+
+historical_events:
+  - event: "COVID-19 Pandemic"
+    date: "2020-2023"
+    description: "Global pandemic that reshaped healthcare, economy, and society"
+    keywords: ["pandemic", "covid", "virus", "health", "lockdown", "vaccine"]
+  
+  - event: "2008 Financial Crisis"
+    date: "2008-2009"
+    description: "Global financial crisis triggered by housing bubble collapse"
+    keywords: ["financial", "crisis", "recession", "banking", "mortgage", "economy"]
+  
+  - event: "Climate Change Agreements"
+    date: "1997-present"
+    description: "International efforts to address climate change including Kyoto and Paris agreements"
+    keywords: ["climate", "environment", "carbon", "emissions", "global warming", "paris"]
+  
+  - event: "Social Media Revolution"
+    date: "2004-present"
+    description: "Rise of social media platforms transforming communication and information sharing"
+    keywords: ["social media", "facebook", "twitter", "information", "digital", "platform"]
+  
+  - event: "AI and Machine Learning Boom"
+    date: "2010-present"
+    description: "Rapid advancement in artificial intelligence and machine learning technologies"
+    keywords: ["artificial intelligence", "machine learning", "AI", "technology", "automation"]
+
+# Feature Flags
+features:
+  enable_tri_summaries: true
+  enable_claim_verification: true
+  enable_trend_prediction: true
+  enable_diversity_control: true
+  enable_historical_context: true
+
+# UI Configuration
+ui:
+  default_diversity_level: 0.5
+  max_trending_topics: 10
+  max_claims_per_article: 5
+  max_articles_display: 20
+  cache_ttl_hours: 1
+
+# Analysis Thresholds
+thresholds:
+  similarity_threshold: 0.3
+  fake_news_confidence: 0.5
+  credibility_high: 0.8
+  credibility_medium: 0.6
+  credibility_low: 0.4
+  bias_threshold: 0.1
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "news_analysis.log"

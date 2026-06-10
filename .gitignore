@@ -1,0 +1,6 @@
+.env
+__pycache__/
+venv/
+.cache/
+Finetuning/model.safetensors
+config.yaml
